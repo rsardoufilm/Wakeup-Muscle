@@ -5,7 +5,7 @@ msgid "code"
 msgstr "Код подключения"
 
 msgid "how"
-msgstr "В Aura Gym откройте Настройки, Часы на Zepp OS, Подключить часы, и введите здесь адрес и код."
+msgstr "В WakeUp Muscle откройте Настройки, Часы на Zepp OS, Подключить часы, и введите здесь адрес и код."
 
 msgid "pair"
 msgstr "Подключить"
@@ -14,7 +14,7 @@ msgid "pairing"
 msgstr "Подключаю…"
 
 msgid "paired"
-msgstr "Подключено к {0}. Откройте Aura Gym на часах."
+msgstr "Подключено к {0}. Откройте WakeUp Muscle на часах."
 
 msgid "failed"
 msgstr "Не вышло. Проверьте адрес и код, код действует десять минут."

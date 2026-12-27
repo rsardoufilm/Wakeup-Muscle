@@ -2,4 +2,4 @@ msgid "lang"
 msgstr "de"
 
 msgid "appName"
-msgstr "Aura Gym"
+msgstr "WakeUp Muscle"

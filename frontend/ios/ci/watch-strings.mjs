@@ -228,7 +228,7 @@ let problems = 0
 for (const [pack, lproj] of Object.entries(LANGS)) {
   const { default: dict } = await import(pathToFileURL(join(root, 'src', 'locales', pack + '.js')).href)
   const lines = [`/* WakeUp Muscle on the Apple Watch, ${lproj}. Written by ios/ci/watch-strings.mjs: change that, not this. */`, '']
-  const brand = value => String(value).replace(/openGym|OpenGym|OpenGymTest|Aura Gym|AuraGym|AuraGen|opengym\\.ch|auragym/gi, 'WakeUp Muscle')
+  const brand = value => String(value).replace(/openGym|OpenGym|OpenGymTest|Aura Gym|AuraGym|AuraGen|opengym\.ch|auragym/gi, 'WakeUp Muscle')
   const put = (k, v) => {
     if (!v) { console.error(`${lproj}: no word for "${k}"`); problems++; return }
     v = brand(v)
