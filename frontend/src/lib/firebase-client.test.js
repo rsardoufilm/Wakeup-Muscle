@@ -158,7 +158,12 @@ describe('Firebase Authentication in native Android', () => {
       code: 'UNIMPLEMENTED',
     })
     mocks.nativeGoogle.mockRejectedValue(nativeError)
-    await expect(client.firebaseGoogleSignIn()).rejects.toBe(nativeError)
+    const error = await client.firebaseGoogleSignIn().catch(value => value)
+    expect(error).toMatchObject({
+      message: nativeError.message,
+      code: 'UNIMPLEMENTED',
+    })
+    expect(error.nativeBridgeDiagnostics).toBeDefined()
     expect(client.firebaseErrorCode(nativeError)).toBe('native-auth-error')
     expect(client.firebaseError(nativeError)).toContain('operação não disponível')
     expect(client.firebaseError(nativeError)).not.toContain('bridge Android não registrou')
