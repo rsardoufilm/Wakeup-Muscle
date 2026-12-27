@@ -117,14 +117,14 @@ export const STRINGS = {
     pl: 'Zapisz wagę', hu: 'Súly rögzítése', tr: 'Kilo kaydet', ru: 'Записать вес', uk: 'Записати вагу', ar: 'سجّل الوزن',
     hi: 'वज़न दर्ज करें', bn: 'ওজন লিখুন', th: 'บันทึกน้ำหนัก', ko: '체중 기록', 'zh-Hans': '记录体重', 'zh-Hant': '記錄體重', sv: 'Logga vikt',
   },
-  'Logs your body weight without opening Aura Gym.': {
-    de: 'Trägt dein Körpergewicht ein, ohne Aura Gym zu öffnen.', fr: 'Note ton poids sans ouvrir Aura Gym.', es: 'Registra tu peso sin abrir Aura Gym.',
-    it: 'Registra il tuo peso senza aprire Aura Gym.', 'pt-PT': 'Regista o teu peso sem abrir o Aura Gym.', 'pt-BR': 'Registra seu peso sem abrir o Aura Gym.',
-    pl: 'Zapisuje twoją wagę bez otwierania Aura Gym.', hu: 'Rögzíti a testsúlyod az Aura Gym megnyitása nélkül.', tr: 'Aura Gym’i açmadan kilonu kaydeder.',
-    ru: 'Записывает ваш вес, не открывая Aura Gym.', uk: 'Записує твою вагу, не відкриваючи Aura Gym.', ar: 'يسجّل وزنك دون فتح Aura Gym.',
-    hi: 'Aura Gym खोले बिना आपका वज़न दर्ज करता है।', bn: 'Aura Gym না খুলেই আপনার ওজন লিখে রাখে।', th: 'บันทึกน้ำหนักตัวโดยไม่ต้องเปิด Aura Gym',
-    ko: 'Aura Gym을 열지 않고 체중을 기록합니다.', 'zh-Hans': '不打开 Aura Gym 就记录你的体重。', 'zh-Hant': '不打開 Aura Gym 就記錄你的體重。',
-    sv: 'Loggar din kroppsvikt utan att öppna Aura Gym.',
+  'Logs your body weight without opening WakeUp Muscle.': {
+    de: 'Trägt dein Körpergewicht ein, ohne WakeUp Muscle zu öffnen.', fr: 'Note ton poids sans ouvrir WakeUp Muscle.', es: 'Registra tu peso sin abrir WakeUp Muscle.',
+    it: 'Registra il tuo peso senza aprire WakeUp Muscle.', 'pt-PT': 'Regista o teu peso sem abrir o WakeUp Muscle.', 'pt-BR': 'Registra seu peso sem abrir o WakeUp Muscle.',
+    pl: 'Zapisuje twoją wagę bez otwierania WakeUp Muscle.', hu: 'Rögzíti a testsúlyod az WakeUp Muscle megnyitása nélkül.', tr: 'WakeUp Muscle’i açmadan kilonu kaydeder.',
+    ru: 'Записывает ваш вес, не открывая WakeUp Muscle.', uk: 'Записує твою вагу, не відкриваючи WakeUp Muscle.', ar: 'يسجّل وزنك دون فتح WakeUp Muscle.',
+    hi: 'WakeUp Muscle खोले बिना आपका वज़न दर्ज करता है।', bn: 'WakeUp Muscle না খুলেই আপনার ওজন লিখে রাখে।', th: 'บันทึกน้ำหนักตัวโดยไม่ต้องเปิด WakeUp Muscle',
+    ko: 'WakeUp Muscle을 열지 않고 체중을 기록합니다.', 'zh-Hans': '不打开 WakeUp Muscle 就记录你的体重。', 'zh-Hant': '不打開 WakeUp Muscle 就記錄你的體重。',
+    sv: 'Loggar din kroppsvikt utan att öppna WakeUp Muscle.',
   },
   'Weight': {
     de: 'Gewicht', fr: 'Poids', es: 'Peso', it: 'Peso', 'pt-PT': 'Peso', 'pt-BR': 'Peso', pl: 'Waga', hu: 'Súly', tr: 'Kilo', ru: 'Вес', uk: 'Вага',
@@ -161,13 +161,13 @@ export const STRINGS = {
     hi: 'बताता है कि आपने लगातार कितने हफ़्ते ट्रेनिंग की।', bn: 'টানা কত সপ্তাহ ট্রেনিং করেছেন তা জানায়।', th: 'บอกว่าคุณฝึกติดต่อกันมากี่สัปดาห์',
     ko: '몇 주 연속으로 운동했는지 알려 줍니다.', 'zh-Hans': '告诉你连续训练了几周。', 'zh-Hant': '告訴你連續訓練了幾週。', sv: 'Berättar hur många veckor i rad du har tränat.',
   },
-  'Open Aura Gym once, then ask me again.': {
-    de: 'Öffne Aura Gym einmal, dann frag mich noch mal.', fr: 'Ouvre Aura Gym une fois, puis redemande-moi.', es: 'Abre Aura Gym una vez y vuelve a preguntarme.',
-    it: 'Apri Aura Gym una volta, poi chiedimelo di nuovo.', 'pt-PT': 'Abre o Aura Gym uma vez e pergunta-me outra vez.', 'pt-BR': 'Abra o Aura Gym uma vez e me pergunte de novo.',
-    pl: 'Otwórz Aura Gym raz, a potem zapytaj mnie jeszcze raz.', hu: 'Nyisd meg egyszer az Aura Gymet, aztán kérdezz újra.', tr: 'Aura Gym’i bir kez aç, sonra bana yine sor.',
-    ru: 'Откройте Aura Gym один раз, а потом спросите снова.', uk: 'Відкрий Aura Gym один раз, а тоді спитай знову.', ar: 'افتح Aura Gym مرة واحدة، ثم اسألني من جديد.',
-    hi: 'Aura Gym एक बार खोलें, फिर मुझसे दोबारा पूछें।', bn: 'Aura Gym একবার খুলুন, তারপর আবার জিজ্ঞেস করুন।', th: 'เปิด Aura Gym สักครั้ง แล้วถามฉันอีกครั้ง',
-    ko: 'Aura Gym을 한 번 연 다음 다시 물어봐 주세요.', 'zh-Hans': '先打开一次 Aura Gym，再来问我。', 'zh-Hant': '先打開一次 Aura Gym，再來問我。', sv: 'Öppna Aura Gym en gång och fråga mig sedan igen.',
+  'Open WakeUp Muscle once, then ask me again.': {
+    de: 'Öffne WakeUp Muscle einmal, dann frag mich noch mal.', fr: 'Ouvre WakeUp Muscle une fois, puis redemande-moi.', es: 'Abre WakeUp Muscle una vez y vuelve a preguntarme.',
+    it: 'Apri WakeUp Muscle una volta, poi chiedimelo di nuovo.', 'pt-PT': 'Abre o WakeUp Muscle uma vez e pergunta-me outra vez.', 'pt-BR': 'Abra o WakeUp Muscle uma vez e me pergunte de novo.',
+    pl: 'Otwórz WakeUp Muscle raz, a potem zapytaj mnie jeszcze raz.', hu: 'Nyisd meg egyszer az WakeUp Muscleet, aztán kérdezz újra.', tr: 'WakeUp Muscle’i bir kez aç, sonra bana yine sor.',
+    ru: 'Откройте WakeUp Muscle один раз, а потом спросите снова.', uk: 'Відкрий WakeUp Muscle один раз, а тоді спитай знову.', ar: 'افتح WakeUp Muscle مرة واحدة، ثم اسألني من جديد.',
+    hi: 'WakeUp Muscle एक बार खोलें, फिर मुझसे दोबारा पूछें।', bn: 'WakeUp Muscle একবার খুলুন, তারপর আবার জিজ্ঞেস করুন।', th: 'เปิด WakeUp Muscle สักครั้ง แล้วถามฉันอีกครั้ง',
+    ko: 'WakeUp Muscle을 한 번 연 다음 다시 물어봐 주세요.', 'zh-Hans': '先打开一次 WakeUp Muscle，再来问我。', 'zh-Hant': '先打開一次 WakeUp Muscle，再來問我。', sv: 'Öppna WakeUp Muscle en gång och fråga mig sedan igen.',
   },
   'You’re in the middle of %@.': {
     de: 'Du bist mitten in %@.', fr: 'Tu es en plein %@.', es: 'Estás en mitad de %@.', it: 'Sei nel mezzo di %@.', 'pt-PT': 'Estás a meio de %@.', 'pt-BR': 'Você está no meio de %@.',
