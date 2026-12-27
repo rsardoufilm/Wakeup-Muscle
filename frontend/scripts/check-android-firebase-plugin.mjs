@@ -54,7 +54,7 @@ const androidClient = googleServices.client?.find(item => item.client_info?.andr
 const hasWebOAuthClient = (androidClient?.oauth_client || []).some(item => item.client_type === 3 && item.client_id)
 if (!androidClient) problems.push('google-services.json must include Android package ch.duartesantos.opengym.test')
 if (!hasWebOAuthClient) problems.push('google-services.json must include an OAuth Web client (client_type=3) for default_web_client_id')
-if (!/rgcfaIncludeGoogle\\s*=\\s*true/.test(variables)) problems.push('android/variables.gradle must set rgcfaIncludeGoogle = true')
+if (!/rgcfaIncludeGoogle\s*=\s*true/.test(variables)) problems.push('android/variables.gradle must set rgcfaIncludeGoogle = true')
 if (config.plugins?.FirebaseAuthentication?.skipNativeAuth !== true)
   problems.push('capacitor.config.json must keep skipNativeAuth=true')
 if (!pluginJs.includes('registerPlugin') || !pluginJs.includes('FirebaseAuthentication'))
