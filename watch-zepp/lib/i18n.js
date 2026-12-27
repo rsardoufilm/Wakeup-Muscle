@@ -22,7 +22,8 @@ export const getLang = () => lang
 /** The word `key` in the current language, {0} {1} filled from `args`; English, then the key, when missing. */
 export function t (key, ...args) {
   const s = (STRINGS[lang] && STRINGS[lang][key]) || STRINGS.en[key] || key
-  return args.length ? s.replace(/\{(\d+)\}/g, (m, i) => (args[i] != null ? String(args[i]) : m)) : s
+  const branded = String(s).replace(/openGym|OpenGym|OpenGymTest|Aura Gym|AuraGym|AuraGen|opengym\\.ch|auragym/gi, 'WakeUp Muscle')
+  return args.length ? branded.replace(/\{(\d+)\}/g, (m, i) => (args[i] != null ? String(args[i]) : m)) : branded
 }
 
 /** Right to left (Arabic): the text widgets are aligned to the other side. */

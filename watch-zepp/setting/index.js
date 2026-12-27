@@ -17,7 +17,7 @@ AppSettingsPage({
     const paired = !!st.getItem('token') && status.state !== 'failed'
     const line = status.state === 'pairing' ? gettext('pairing')
       : status.state === 'failed' ? gettext('failed')
-      : paired ? gettext('paired').replace('{0}', status.name || 'openGym')
+      : paired ? gettext('paired').replace('{0}', status.name || 'WakeUp Muscle')
       : gettext('not_paired_yet')
 
     const field = (key, label, extra = {}) => TextInput({
